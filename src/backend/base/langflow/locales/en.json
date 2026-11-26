@@ -139,6 +139,8 @@
   "components.altkagent.inputs.format_instructions.info.ac4bd26f": "Generic Template for structured output formatting. Valid only with Structured response.",
   "components.altkagent.inputs.handle_parsing_errors.display_name.e69ed7dd": "Handle Parse Errors",
   "components.altkagent.inputs.handle_parsing_errors.info.b9419c80": "Should the Agent fix errors when reading user input for better processing?",
+  "components.altkagent.inputs.hook_bindings.display_name.12e462dc": "Reviewed hook flows",
+  "components.altkagent.inputs.hook_bindings.info.e26f385c": "Ordered Hook flow bindings managed by the harness.",
   "components.altkagent.inputs.input_value.display_name.36ecb4f8": "Input",
   "components.altkagent.inputs.input_value.info.1db82848": "The input provided by the user for the agent to process.",
   "components.altkagent.inputs.max_iterations.display_name.7f9bd647": "Max Iterations",
