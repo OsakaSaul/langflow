@@ -169,6 +169,8 @@
   "components.altkagent.inputs.n_messages.info.39873fa8": "Number of chat history messages to retrieve.",
   "components.altkagent.inputs.output_schema.display_name.21e3cb67": "Output Schema",
   "components.altkagent.inputs.output_schema.info.3b7a7b80": "Schema Validation: Define the structure and data types for structured output. No validation if no output schema.",
+  "components.altkagent.inputs.permission_binding.display_name.ea09da57": "Reviewed permission flow",
+  "components.altkagent.inputs.permission_binding.info.95f0252a": "The reviewed PermissionGate flow applied before tool execution.",
   "components.altkagent.inputs.project_id.display_name.c7feb8db": "watsonx Project ID",
   "components.altkagent.inputs.project_id.info.0d91e5f5": "The project ID associated with the foundation model (IBM watsonx.ai only)",
   "components.altkagent.inputs.response_processing_size_threshold.display_name.84c35424": "Response Processing Size Threshold",
